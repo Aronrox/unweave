@@ -11,6 +11,10 @@ An arrow-escape puzzle game for Android. Tap an arrow and it slides off the way 
 
 Levels are built on the phone from the level number, so level 40 is the same board for everyone. The generator refuses any arrow that would leave the board stuck, so every level can be cleared.
 
+## Download
+
+Get the latest APK from [Releases](https://github.com/Aronrox/unweave/releases/latest). You need Android 8.0 or newer. See the [changelog](CHANGELOG.md) for what changed.
+
 ## Build
 
 You need JDK 17 or newer, the Android SDK (platform 36) and Gradle 8.13 or newer. The app runs on Android 8.0 and up.
