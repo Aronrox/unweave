@@ -19,6 +19,8 @@ android {
         versionCode = 7
         versionName = "1.4"
     }
+    // Built files carry the version, such as Unweave-1.4-release.apk.
+    base.archivesName = "Unweave-${defaultConfig.versionName}"
     signingConfigs {
         if (!keys.isEmpty) create("release") {
             storeFile = rootProject.file(keys.getProperty("file"))
